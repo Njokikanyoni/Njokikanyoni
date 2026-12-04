@@ -1,3 +1,4 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:2563EB&height=200&section=header&text=NJOKI%20%7C%20DATA%20ANALYTICS&fontSize=30&fontColor=ffffff&fontAlignY=40&animation=fadeIn)
 #  Hey, I'm Njoki!
 
 ### Data Analyst | Applied Statistics | Business Intelligence
