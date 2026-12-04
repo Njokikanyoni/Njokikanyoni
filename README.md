@@ -42,4 +42,5 @@ More projects coming soon! I'm currently building and documenting my analytics p
 
 ---
 
-*Learning continuously. Building consistently. Growing through data.* ✨
+
+
