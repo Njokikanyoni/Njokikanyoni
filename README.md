@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Njoki!
+#  Hey, I'm Njoki!
 
 ### Data Analyst | Applied Statistics | Business Intelligence
 
